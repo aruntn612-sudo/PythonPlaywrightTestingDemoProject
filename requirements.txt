@@ -1,0 +1,6 @@
+#Project dependencies
+pytest-playwright
+pytest-xdist # plugins for parallel execution
+pytest-html #HTML reporting
+allure-pytest
+

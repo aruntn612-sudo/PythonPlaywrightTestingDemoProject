@@ -1,0 +1,26 @@
+{
+  "_Comment": "Values equal to Replace me, tests that need them are skipped with pytest.skip()",
+  
+  "login": {
+    "valid_creadentials": {
+      "username": "student",
+      "password": "Password123",
+      "expected_error": "Your username is invalid!"
+    },
+    "Invalid_creadentials": [{
+      "username": "abcsjh",
+      "password": "Password123",
+      "expected_error": "Your username is invalid!"
+    },
+    {
+      "username": "student",
+      "password": "Password@099",
+      "expected_error": "Your password is invalid!"
+    },{
+      "username": "",
+      "password": "",
+      "expected_error": "Your username is invalid!"
+    }
+]
+  }
+}
